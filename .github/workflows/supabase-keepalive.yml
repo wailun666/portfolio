@@ -1,0 +1,30 @@
+name: supabase-keepalive
+
+# Supabase free-tier projects pause after ~1 week without API activity.
+# This pings each project's REST endpoint daily so the live demos stay awake.
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Swaplly Supabase
+        run: |
+          curl -fsS --max-time 30 "https://ljbrzegwpykjbfwakldf.supabase.co/rest/v1/" \
+            -H "apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxqYnJ6ZWd3cHlramJmd2FrbGRmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzc0NjU1MjQsImV4cCI6MjA5MzA0MTUyNH0.tP2M2EbfGFS2fWatFKFyLDFKNF_XaoTJkHymPao_y90" \
+            -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxqYnJ6ZWd3cHlramJmd2FrbGRmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzc0NjU1MjQsImV4cCI6MjA5MzA0MTUyNH0.tP2M2EbfGFS2fWatFKFyLDFKNF_XaoTJkHymPao_y90" \
+            || echo "swaplly ping failed (project may be paused - check dashboard)"
+      - name: Ping Travelease Supabase
+        run: |
+          curl -fsS --max-time 30 "https://pewpzfxubdgquvcahemh.supabase.co/rest/v1/" \
+            -H "apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBld3B6Znh1YmRncXV2Y2FoZW1oIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODU3NDY2NTgsImV4cCI6MjEwMTMyMjY1OH0.yyxMdTFf7cIUy5oA-e_4vRzNsR_1WXpDTf2QiKbLtiY" \
+            -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBld3B6Znh1YmRncXV2Y2FoZW1oIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODU3NDY2NTgsImV4cCI6MjEwMTMyMjY1OH0.yyxMdTFf7cIUy5oA-e_4vRzNsR_1WXpDTf2QiKbLtiY" \
+            || echo "travelease ping failed (project may be paused - check dashboard)"
+      - name: Ping ReadingAid Supabase
+        run: |
+          # ReadingAid Supabase URL lives in the local secrets file; replace
+          # the placeholder below if you want this project kept awake too.
+          echo "skipped (SUPABASE_URL for reading-aid not committed to the repo)"

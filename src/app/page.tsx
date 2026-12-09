@@ -1,69 +1,151 @@
-import Image from "next/image";
+import ProjectCard from "@/components/ProjectCard";
+import { projects, skills } from "@/data/projects";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <div className="min-h-screen bg-zinc-950 font-sans text-zinc-200">
+      {/* Header */}
+      <header className="sticky top-0 z-10 border-b border-zinc-800/80 bg-zinc-950/80 backdrop-blur">
+        <nav className="mx-auto flex max-w-4xl items-center justify-between px-6 py-4">
+          <span className="font-semibold text-zinc-100">Tan Wai Lun</span>
+          <div className="flex gap-5 text-sm text-zinc-400">
+            <a href="#about" className="transition-colors hover:text-zinc-100">
+              About
+            </a>
+            <a href="#projects" className="transition-colors hover:text-zinc-100">
+              Projects
+            </a>
+            <a href="#skills" className="transition-colors hover:text-zinc-100">
+              Skills
+            </a>
+            <a href="#contact" className="transition-colors hover:text-zinc-100">
+              Contact
+            </a>
+          </div>
+        </nav>
+      </header>
+
+      <main className="mx-auto max-w-4xl px-6">
+        {/* Hero */}
+        <section className="py-24 text-center sm:py-32">
+          <p className="text-sm font-medium uppercase tracking-widest text-indigo-400">
+            Flutter · Full-Stack · Supabase
           </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+          <h1 className="mt-4 text-4xl font-bold tracking-tight text-zinc-50 sm:text-5xl">
+            Hi, I&apos;m Tan Wai Lun
+          </h1>
+          <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-zinc-400">
+            Computer Science student at TAR UMT who builds mobile and web apps
+            end-to-end — Flutter front-ends, Supabase backends, and the
+            occasional Java or PHP server in between.
+          </p>
+          <div className="mt-8 flex flex-wrap justify-center gap-4">
+            <a
+              href="#projects"
+              className="rounded-full bg-indigo-600 px-6 py-2.5 text-sm font-medium text-white transition-colors hover:bg-indigo-500"
+            >
+              View my projects
+            </a>
+            <a
+              href="https://github.com/wailun666"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-zinc-700 px-6 py-2.5 text-sm font-medium text-zinc-300 transition-colors hover:border-zinc-500 hover:text-zinc-100"
+            >
+              GitHub ↗
+            </a>
+          </div>
+        </section>
+
+        {/* About */}
+        <section id="about" className="scroll-mt-20 py-16">
+          <h2 className="text-2xl font-bold text-zinc-100">About</h2>
+          <p className="mt-4 leading-relaxed text-zinc-400">
+            I started with a static bakery website in my first semester and
+            have been building ever since: a Jakarta EE e-commerce system, a
+            PHP grocery store, three Flutter apps on Supabase, and a final year
+            project that turns a phone camera into a reading aid. I enjoy
+            shipping complete products — database schema to polished UI.
+          </p>
+          <div className="mt-6 grid gap-4 sm:grid-cols-2">
+            <div className="rounded-2xl border border-zinc-800 bg-zinc-900/50 p-5">
+              <h3 className="font-semibold text-zinc-100">
+                Diploma in Computer Science
+              </h3>
+              <p className="mt-1 text-sm text-zinc-400">
+                TAR UMT — 2023 to 2025
+              </p>
+              <p className="mt-2 text-sm text-zinc-500">
+                Web design, programming, databases, GUI &amp; web application
+                programming.
+              </p>
+            </div>
+            <div className="rounded-2xl border border-zinc-800 bg-zinc-900/50 p-5">
+              <h3 className="font-semibold text-zinc-100">
+                Bachelor of Computer Science
+              </h3>
+              <p className="mt-1 text-sm text-zinc-400">
+                TAR UMT — 2025 to present
+              </p>
+              <p className="mt-2 text-sm text-zinc-500">
+                Collaborative development, software engineering, security —
+                final year project: ReadingAid.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* Projects */}
+        <section id="projects" className="scroll-mt-20 py-16">
+          <h2 className="text-2xl font-bold text-zinc-100">Projects</h2>
+          <p className="mt-2 text-sm text-zinc-500">
+            Mobile apps first, then web — newest and strongest work on top.
+          </p>
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
+            {projects.map((project) => (
+              <ProjectCard key={project.slug} project={project} />
+            ))}
+          </div>
+        </section>
+
+        {/* Skills */}
+        <section id="skills" className="scroll-mt-20 py-16">
+          <h2 className="text-2xl font-bold text-zinc-100">Skills</h2>
+          <ul className="mt-6 flex flex-wrap gap-2">
+            {skills.map((skill) => (
+              <li
+                key={skill}
+                className="rounded-full border border-zinc-700/60 bg-zinc-900/50 px-4 py-1.5 text-sm text-zinc-300"
+              >
+                {skill}
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        {/* Contact */}
+        <section id="contact" className="scroll-mt-20 py-16 pb-28">
+          <h2 className="text-2xl font-bold text-zinc-100">Contact</h2>
+          <p className="mt-4 text-zinc-400">
+            The fastest way to reach me is GitHub — every project above links
+            to its repository.
+          </p>
+          <div className="mt-6 flex flex-wrap gap-4">
+            <a
+              href="https://github.com/wailun666"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-zinc-700 px-6 py-2.5 text-sm font-medium text-zinc-300 transition-colors hover:border-zinc-500 hover:text-zinc-100"
+            >
+              github.com/wailun666 ↗
+            </a>
+          </div>
+        </section>
       </main>
+
+      <footer className="border-t border-zinc-800/80 py-8 text-center text-sm text-zinc-600">
+        © 2026 Tan Wai Lun
+      </footer>
     </div>
   );
 }
