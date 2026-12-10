@@ -35,6 +35,7 @@ export const projects: Project[] = [
     course: "Degree Y3S1 — Collaborative Development",
     github: "https://github.com/wailun666/travelease",
     demo: "https://travelease.vercel.app",
+    apk: "https://github.com/wailun666/travelease/releases/tag/v1.0.0",
   },
   {
     slug: "swaplly",
