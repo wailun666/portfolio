@@ -36,9 +36,9 @@ export const projects: Project[] = [
     tech: ["Flutter", "React", "TypeScript", "Vite", "Supabase", "Leaflet", "WebRTC"],
     course: "Degree Y3S1 — Collaborative Development",
     github: "https://github.com/wailun666/travelease",
-    demo: "https://travelease.vercel.app",
+    demo: "https://travelease-sepia.vercel.app",
     demoLabel: "Staff portal",
-    mobileDemo: "https://travelease-mobile-ethan-f36b.vercel.app",
+    mobileDemo: "https://travelease-mobile.vercel.app",
     apk: "https://github.com/wailun666/travelease/releases/tag/v1.0.0",
   },
   {
