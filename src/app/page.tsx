@@ -133,10 +133,32 @@ export default function Home() {
         <section id="contact" className="scroll-mt-20 py-16 pb-28">
           <h2 className="text-2xl font-bold text-zinc-100">Contact</h2>
           <p className="mt-4 text-zinc-400">
-            The fastest way to reach me is GitHub — every project above links
-            to its repository.
+            Open to opportunities and collaborations — reach me on any of
+            these:
           </p>
           <div className="mt-6 flex flex-wrap gap-4">
+            <a
+              href="mailto:wailun.wt@gmail.com"
+              className="rounded-full border border-zinc-700 px-6 py-2.5 text-sm font-medium text-zinc-300 transition-colors hover:border-zinc-500 hover:text-zinc-100"
+            >
+              wailun.wt@gmail.com
+            </a>
+            <a
+              href="https://wa.me/60104052045"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-zinc-700 px-6 py-2.5 text-sm font-medium text-zinc-300 transition-colors hover:border-zinc-500 hover:text-zinc-100"
+            >
+              WhatsApp: 010-405 2045 ↗
+            </a>
+            <a
+              href="https://www.linkedin.com/in/wailun-tan-32767123b/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-zinc-700 px-6 py-2.5 text-sm font-medium text-zinc-300 transition-colors hover:border-zinc-500 hover:text-zinc-100"
+            >
+              LinkedIn ↗
+            </a>
             <a
               href="https://github.com/wailun666"
               target="_blank"
