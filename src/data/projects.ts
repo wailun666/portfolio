@@ -60,6 +60,7 @@ export const projects: Project[] = [
     tech: ["Java", "Jakarta EE", "JSP", "JPA", "MySQL", "GlassFish"],
     course: "Diploma Y2S3 — GUI & Web Application Programming",
     github: "https://github.com/wailun666/unpopular",
+    demo: "https://unpopular-zbkn.onrender.com/unpopular/",
   },
   {
     slug: "earth-grocer",
