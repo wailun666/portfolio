@@ -141,7 +141,7 @@ export default function Home() {
               href="mailto:wailun.wt@gmail.com"
               className="rounded-full border border-zinc-700 px-6 py-2.5 text-sm font-medium text-zinc-300 transition-colors hover:border-zinc-500 hover:text-zinc-100"
             >
-              wailun.wt@gmail.com
+              Email
             </a>
             <a
               href="https://wa.me/60104052045"
@@ -149,7 +149,7 @@ export default function Home() {
               rel="noopener noreferrer"
               className="rounded-full border border-zinc-700 px-6 py-2.5 text-sm font-medium text-zinc-300 transition-colors hover:border-zinc-500 hover:text-zinc-100"
             >
-              WhatsApp: 010-405 2045 ↗
+              WhatsApp ↗
             </a>
             <a
               href="https://www.linkedin.com/in/wailun-tan-32767123b/"
@@ -165,7 +165,7 @@ export default function Home() {
               rel="noopener noreferrer"
               className="rounded-full border border-zinc-700 px-6 py-2.5 text-sm font-medium text-zinc-300 transition-colors hover:border-zinc-500 hover:text-zinc-100"
             >
-              github.com/wailun666 ↗
+              GitHub ↗
             </a>
           </div>
         </section>
