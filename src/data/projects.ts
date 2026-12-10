@@ -49,6 +49,7 @@ export const projects: Project[] = [
     course: "Degree Y2S3 — Mobile Application Development",
     github: "https://github.com/wailun666/swaplly",
     demo: "https://swaplly.vercel.app",
+    apk: "https://github.com/wailun666/swaplly/releases/tag/v1.0.0",
   },
   {
     slug: "unpopular",
