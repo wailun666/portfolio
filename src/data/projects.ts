@@ -7,6 +7,7 @@ export type Project = {
   course: string;
   github: string;
   demo?: string; // live demo URL — filled in once the project is deployed
+  demoLabel?: string; // custom label for the demo link (default "Live demo")
   mobileDemo?: string; // optional second live demo (e.g. Flutter app built for web)
   apk?: string; // APK download URL
   featured?: boolean;
@@ -31,11 +32,12 @@ export const projects: Project[] = [
     name: "TravelEase",
     tagline: "Travel companion platform — Flutter app, React web app, Supabase backend",
     description:
-      "Collaborative group project. A travel platform with a Flutter mobile app (live location sharing, maps, voice input, WebRTC), a React web app (Leaflet maps, PDF itinerary export) and a Supabase backend with edge functions, migrations and RLS.",
+      "Collaborative group project. A travel platform with a Flutter mobile app for travellers (live location sharing, maps, voice input, WebRTC), a React staff portal for operators (SOS requests, announcements, queue management, staff accounts, analytics) and a Supabase backend with edge functions, migrations and RLS.",
     tech: ["Flutter", "React", "TypeScript", "Vite", "Supabase", "Leaflet", "WebRTC"],
     course: "Degree Y3S1 — Collaborative Development",
     github: "https://github.com/wailun666/travelease",
     demo: "https://travelease.vercel.app",
+    demoLabel: "Staff portal",
     mobileDemo: "https://travelease-mobile-ethan-f36b.vercel.app",
     apk: "https://github.com/wailun666/travelease/releases/tag/v1.0.0",
   },

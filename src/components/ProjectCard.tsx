@@ -46,7 +46,7 @@ export default function ProjectCard({ project }: { project: Project }) {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-sm font-medium text-emerald-400 transition-colors hover:text-emerald-300"
           >
-            Live demo ↗
+            {project.demoLabel ?? "Live demo"} ↗
           </a>
         )}
         {project.mobileDemo && (
