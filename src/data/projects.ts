@@ -7,6 +7,7 @@ export type Project = {
   course: string;
   github: string;
   demo?: string; // live demo URL — filled in once the project is deployed
+  mobileDemo?: string; // optional second live demo (e.g. Flutter app built for web)
   apk?: string; // APK download URL
   featured?: boolean;
 };
@@ -35,6 +36,7 @@ export const projects: Project[] = [
     course: "Degree Y3S1 — Collaborative Development",
     github: "https://github.com/wailun666/travelease",
     demo: "https://travelease.vercel.app",
+    mobileDemo: "https://travelease-mobile-ethan-f36b.vercel.app",
     apk: "https://github.com/wailun666/travelease/releases/tag/v1.0.0",
   },
   {

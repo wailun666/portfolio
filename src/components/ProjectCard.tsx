@@ -49,6 +49,16 @@ export default function ProjectCard({ project }: { project: Project }) {
             Live demo ↗
           </a>
         )}
+        {project.mobileDemo && (
+          <a
+            href={project.mobileDemo}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-emerald-400 transition-colors hover:text-emerald-300"
+          >
+            Mobile demo ↗
+          </a>
+        )}
         {project.apk && (
           <a
             href={project.apk}
