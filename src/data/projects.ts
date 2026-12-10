@@ -43,7 +43,7 @@ export const projects: Project[] = [
     description:
       "Group project. A Flutter marketplace with swipe-card browsing, real-time chat, an AI chat assistant, push notifications and Stripe payments via Supabase edge functions. Built on Supabase (PostgreSQL + RLS) with a local SQLite fallback for offline favourites.",
     tech: ["Flutter", "Supabase", "Stripe", "Edge Functions", "PostgreSQL", "SQLite"],
-    course: "Degree Y2S3",
+    course: "Degree Y2S3 — Mobile Application Development",
     github: "https://github.com/wailun666/swaplly",
     demo: "https://swaplly.vercel.app",
   },
@@ -64,7 +64,7 @@ export const projects: Project[] = [
     description:
       "Group project. A PHP grocery store with a customer portal and admin CMS: product search and wishlists, Stripe payments, QR code pickup vouchers, PDF invoices (TCPDF) and email notifications (PHPMailer) on MySQL/MariaDB.",
     tech: ["PHP", "MySQL", "Stripe", "TCPDF", "PHPMailer", "JavaScript"],
-    course: "Degree Y2S2",
+    course: "Degree Y2S2 — Web-Based Integrated Systems",
     github: "https://github.com/wailun666/earth-grocer",
     demo: "https://earth-grocer.onrender.com",
   },
