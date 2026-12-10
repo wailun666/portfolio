@@ -75,6 +75,9 @@ export default function Home() {
               <p className="mt-1 text-sm text-zinc-400">
                 TAR UMT — 2023 to 2025
               </p>
+              <p className="mt-1 text-sm font-medium text-emerald-400">
+                CGPA: 3.9721 / 4.0
+              </p>
               <p className="mt-2 text-sm text-zinc-500">
                 Web design, programming, databases, GUI &amp; web application
                 programming.
@@ -86,6 +89,9 @@ export default function Home() {
               </h3>
               <p className="mt-1 text-sm text-zinc-400">
                 TAR UMT — 2025 to present
+              </p>
+              <p className="mt-1 text-sm font-medium text-emerald-400">
+                CGPA: 3.9531 / 4.0 (current)
               </p>
               <p className="mt-2 text-sm text-zinc-500">
                 Collaborative development, software engineering, security —
