@@ -112,5 +112,8 @@ export const skills = [
   "Docker",
   "GitHub Actions (CI/CD)",
   "Vercel / Render / TiDB Cloud",
+  "AWS (EC2, RDS, Load Balancing)",
+  "Linux",
+  "Computer networking (Cisco NetAcad)",
   "Git / GitHub",
 ];
