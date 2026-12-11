@@ -39,8 +39,8 @@ export default function Home() {
             Hi, I&apos;m Tan Wai Lun
           </h1>
           <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-            Computer Science student at TAR UMT who builds mobile and web apps
-            end-to-end — Flutter front-ends, Supabase backends, and the
+            Software Engineering student at TAR UMT who builds mobile and web
+            apps end-to-end — Flutter front-ends, Supabase backends, and the
             occasional Java or PHP server in between.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
@@ -91,7 +91,7 @@ export default function Home() {
             </div>
             <div className="rounded-2xl border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900/50">
               <h3 className="font-semibold text-zinc-900 dark:text-zinc-100">
-                Bachelor of Computer Science
+                Bachelor of Software Engineering
               </h3>
               <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">
                 TAR UMT — 2025 to present

@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Tan Wai Lun — Portfolio",
   description:
-    "Portfolio of Tan Wai Lun, computer science student and mobile/full-stack developer. Flutter, Supabase, React, Java and PHP projects.",
+    "Portfolio of Tan Wai Lun, software engineering student and mobile/full-stack developer. Flutter, Supabase, React, Java and PHP projects.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
