@@ -94,16 +94,22 @@ export default function Home() {
                 </summary>
                 <ul className="mt-2 flex flex-wrap gap-1.5">
                   {[
-                    "Programming",
-                    "Introduction to IT",
+                    "Programming Concepts & Design 1 (C)",
+                    "Introduction to Information Technology",
                     "Web Design & Development",
                     "System Analysis & Design",
-                    "Object-Oriented Programming",
-                    "Database Systems",
-                    "Data Science",
-                    "Data Mining",
-                    "Computer System Architecture",
-                    "GUI & Web Application Programming",
+                    "Programming Concepts & Design 2 (C)",
+                    "Introduction to Data Science (R)",
+                    "Database Development & Application (SQL)",
+                    "Statistics",
+                    "Algebra",
+                    "Object-Oriented Programming Techniques (Java)",
+                    "Introduction to Data Mining",
+                    "Computer Systems Architecture",
+                    "Statistics II",
+                    "Fundamentals of Computer Networks",
+                    "Operating Systems (Linux)",
+                    "GUI & Web Application Programming (Java)",
                   ].map((c) => (
                     <li
                       key={c}
@@ -135,16 +141,21 @@ export default function Home() {
                 </summary>
                 <ul className="mt-2 flex flex-wrap gap-1.5">
                   {[
-                    "Mobile Application Development",
-                    "Web-Based Integrated Systems",
-                    "Software Design & Architecture",
-                    "Software Project Management",
-                    "Collaborative Development",
-                    "Software Security",
                     "Data Structures & Algorithms",
-                    "Artificial Intelligence",
-                    "Image Processing",
+                    "Artificial Intelligence (Python)",
+                    "Software Engineering",
+                    "Web-Based Integrated Systems (PHP)",
+                    "Software Design & Architecture",
                     "Software Requirements Engineering",
+                    "Advanced Database Management",
+                    "Software Engineering Ethics & Professionalism",
+                    "Software Quality & Measurement",
+                    "Software Testing",
+                    "Mobile Application Development (Flutter)",
+                    "Image Processing (Python)",
+                    "Cloud Computing (AWS)",
+                    "Collaborative Development",
+                    "Software Project Management",
                   ].map((c) => (
                     <li
                       key={c}
