@@ -63,6 +63,16 @@ export default function ProjectCard({ project }: { project: Project }) {
             Mobile demo ↗
           </a>
         )}
+        {project.cmsDemo && (
+          <a
+            href={project.cmsDemo}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-sky-600 transition-colors hover:text-sky-500 dark:text-sky-400 dark:hover:text-sky-300"
+          >
+            Admin CMS ↗
+          </a>
+        )}
         {project.apk && (
           <a
             href={project.apk}

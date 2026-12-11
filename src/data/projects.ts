@@ -9,6 +9,7 @@ export type Project = {
   demo?: string; // live demo URL — filled in once the project is deployed
   demoLabel?: string; // custom label for the demo link (default "Live demo")
   mobileDemo?: string; // optional second live demo (e.g. Flutter app built for web)
+  cmsDemo?: string; // optional cms demo
   apk?: string; // APK download URL
   featured?: boolean;
 };
@@ -63,6 +64,7 @@ export const projects: Project[] = [
     course: "Diploma Y2S3 — GUI & Web Application Programming",
     github: "https://github.com/wailun666/unpopular",
     demo: "https://unpopular-zbkn.onrender.com/unpopular/",
+    cmsDemo: "https://unpopular-zbkn.onrender.com/unpopular/cms/dashboard",
   },
   {
     slug: "earth-grocer",
@@ -74,6 +76,7 @@ export const projects: Project[] = [
     course: "Degree Y2S2 — Web-Based Integrated Systems",
     github: "https://github.com/wailun666/earth-grocer",
     demo: "https://earth-grocer.onrender.com",
+    cmsDemo: "https://earth-grocer.onrender.com/cms",
   },
   {
     slug: "sweet-delite",
