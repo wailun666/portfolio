@@ -88,6 +88,32 @@ export default function Home() {
                 Web design, programming, databases, GUI &amp; web application
                 programming.
               </p>
+              <details className="mt-3">
+                <summary className="cursor-pointer select-none text-sm font-medium text-indigo-600 transition-colors hover:text-indigo-500 dark:text-indigo-400 dark:hover:text-indigo-300">
+                  Courses taken
+                </summary>
+                <ul className="mt-2 flex flex-wrap gap-1.5">
+                  {[
+                    "Programming",
+                    "Introduction to IT",
+                    "Web Design & Development",
+                    "System Analysis & Design",
+                    "Object-Oriented Programming",
+                    "Database Systems",
+                    "Data Science",
+                    "Data Mining",
+                    "Computer System Architecture",
+                    "GUI & Web Application Programming",
+                  ].map((c) => (
+                    <li
+                      key={c}
+                      className="rounded-full border border-zinc-200 px-2.5 py-0.5 text-xs text-zinc-500 dark:border-zinc-700/60 dark:text-zinc-400"
+                    >
+                      {c}
+                    </li>
+                  ))}
+                </ul>
+              </details>
             </div>
             <div className="rounded-2xl border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900/50">
               <h3 className="font-semibold text-zinc-900 dark:text-zinc-100">
@@ -103,6 +129,32 @@ export default function Home() {
                 Collaborative development, software engineering, security —
                 final year project: ReadingAid.
               </p>
+              <details className="mt-3">
+                <summary className="cursor-pointer select-none text-sm font-medium text-indigo-600 transition-colors hover:text-indigo-500 dark:text-indigo-400 dark:hover:text-indigo-300">
+                  Courses taken
+                </summary>
+                <ul className="mt-2 flex flex-wrap gap-1.5">
+                  {[
+                    "Mobile Application Development",
+                    "Web-Based Integrated Systems",
+                    "Software Design & Architecture",
+                    "Software Project Management",
+                    "Collaborative Development",
+                    "Software Security",
+                    "Data Structures & Algorithms",
+                    "Artificial Intelligence",
+                    "Image Processing",
+                    "Software Requirements Engineering",
+                  ].map((c) => (
+                    <li
+                      key={c}
+                      className="rounded-full border border-zinc-200 px-2.5 py-0.5 text-xs text-zinc-500 dark:border-zinc-700/60 dark:text-zinc-400"
+                    >
+                      {c}
+                    </li>
+                  ))}
+                </ul>
+              </details>
             </div>
           </div>
         </section>
