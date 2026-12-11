@@ -103,7 +103,7 @@ export const skills = [
   "Database design (ER modelling, schema design)",
   "Requirements gathering",
   "System architecture design",
-  "Testing & QA",
+  "Testing & QA (Katalon, Appium)",
   "Technical documentation",
   "TFLite on-device inference",
   "ML Kit OCR",

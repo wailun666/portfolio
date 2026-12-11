@@ -73,7 +73,7 @@ export default function Home() {
             project that turns a phone camera into a reading aid. I enjoy
             shipping complete products — database schema to polished UI.
           </p>
-          <div className="mt-6 grid gap-4 sm:grid-cols-2">
+          <div className="mt-6 grid items-start gap-4 sm:grid-cols-2">
             <div className="rounded-2xl border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900/50">
               <h3 className="font-semibold text-zinc-900 dark:text-zinc-100">
                 Diploma in Computer Science
